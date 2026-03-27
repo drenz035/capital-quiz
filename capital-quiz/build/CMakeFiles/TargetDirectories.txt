@@ -1,0 +1,3 @@
+C:/Users/andre/OneDrive/Área de Trabalho/projetos/capital-quiz/build/CMakeFiles/quiz.dir
+C:/Users/andre/OneDrive/Área de Trabalho/projetos/capital-quiz/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/andre/OneDrive/Área de Trabalho/projetos/capital-quiz/build/CMakeFiles/ZERO_CHECK.dir

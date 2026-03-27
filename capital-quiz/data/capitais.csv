@@ -1,0 +1,32 @@
+# Formato: Pais;Capital
+# Linhas começando com # são ignoradas pelo programa
+Brasil;Brasília
+Argentina;Buenos Aires
+França;Paris
+Japão;Tóquio
+Alemanha;Berlim
+Itália;Roma
+Portugal;Lisboa
+Espanha;Madri
+México;Cidade do México
+Canadá;Ottawa
+Austrália;Camberra
+China;Pequim
+Índia;Nova Delhi
+Rússia;Moscou
+Estados Unidos;Washington D.C.
+Egito;Cairo
+África do Sul;Pretória
+Nigéria;Abuja
+Kenya;Nairóbi
+Chile;Santiago
+Peru;Lima
+Colômbia;Bogotá
+Venezuela;Caracas
+Uruguai;Montevidéu
+Bolívia;Sucre
+Paraguai;Assunção
+Equador;Quito
+Cuba;Havana
+Jamaica;Kingston
+Haiti;Porto Príncipe

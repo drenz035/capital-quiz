@@ -1,0 +1,4 @@
+2026-03-27 00:46:38 | Jogador: João | Acertos: 0 | Erros: 10 | Total: 10
+2026-03-27 17:23:59 | Jogador: andre | Acertos: 0 | Erros: 10 | Total: 10
+2026-03-27 17:31:17 | Jogador: Anônimo | Acertos: 1 | Erros: 9 | Total: 10
+2026-03-27 17:41:50 | Jogador: Anônimo | Acertos: 0 | Erros: 10 | Total: 10
